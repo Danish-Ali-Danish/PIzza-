@@ -1,0 +1,5 @@
+{
+  "name": "FireSlice Pizza Admin Dashboard",
+  "description": "A professional, dark-mode admin dashboard for an enterprise pizza restaurant system. It provides complete CRUD functionality for managing menu items, orders, users, promotions, and viewing reports.",
+  "requestFramePermissions": []
+}
